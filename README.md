@@ -1,6 +1,6 @@
-# Calgary Data Viewer
+# Market Data Viewer
 
-A modern, interactive web application to view and explore location data from Calgary.
+A modern, interactive web application to view and explore market location data.
 
 ## Features
 
@@ -22,8 +22,8 @@ A modern, interactive web application to view and explore location data from Cal
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/calgary-data-viewer.git
-cd calgary-data-viewer
+git clone https://github.com/modasir321/marketdata.git
+cd marketdata
 ```
 
 2. Run the local server:
@@ -38,7 +38,7 @@ Alternatively, you can open `index.html` directly in your browser (though some b
 ## Project Structure
 
 ```
-calgary-data-viewer/
+marketdata/
 ├── Calgary_Data.csv    # Location data
 ├── index.html          # Main web application
 ├── server.py           # Python HTTP server

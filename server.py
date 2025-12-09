@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Simple HTTP server to serve the Calgary Data website.
+Simple HTTP server to serve the Market Data Viewer website.
 Run this script and open http://localhost:8000 in your browser.
 """
 
