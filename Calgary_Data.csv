@@ -1,0 +1,101 @@
+id,name,latitude,longitude,city,category,status,website,popup_info
+1,Location_1,31.162606,63.747161,Quetta,Hospital,Active,https://example.com/location_1,This is a sample popup description for Location 1
+2,Location_2,33.312296,62.510284,Peshawar,Research Site,Active,https://example.com/location_2,This is a sample popup description for Location 2
+3,Location_3,29.045128,64.252289,Multan,School,Inactive,https://example.com/location_3,This is a sample popup description for Location 3
+4,Location_4,31.227721,74.137097,Hyderabad,Market,Under Construction,https://example.com/location_4,This is a sample popup description for Location 4
+5,Location_5,35.370503,70.47963,Hyderabad,Market,Inactive,https://example.com/location_5,This is a sample popup description for Location 5
+6,Location_6,25.392634,73.706793,Lahore,School,Inactive,https://example.com/location_6,This is a sample popup description for Location 6
+7,Location_7,31.602522,64.784221,Islamabad,School,Under Construction,https://example.com/location_7,This is a sample popup description for Location 7
+8,Location_8,27.897226,62.289328,Quetta,School,Active,https://example.com/location_8,This is a sample popup description for Location 8
+9,Location_9,30.761228,62.446775,Multan,School,Active,https://example.com/location_9,This is a sample popup description for Location 9
+10,Location_10,26.122849,73.972349,Peshawar,School,Inactive,https://example.com/location_10,This is a sample popup description for Location 10
+11,Location_11,26.828351,73.795854,Quetta,Office,Active,https://example.com/location_11,This is a sample popup description for Location 11
+12,Location_12,25.311122,69.019608,Multan,School,Active,https://example.com/location_12,This is a sample popup description for Location 12
+13,Location_13,25.747223,62.080087,Multan,Hospital,Under Construction,https://example.com/location_13,This is a sample popup description for Location 13
+14,Location_14,30.006762,74.151111,Quetta,Research Site,Inactive,https://example.com/location_14,This is a sample popup description for Location 14
+15,Location_15,34.253519,75.315421,Karachi,Hospital,Inactive,https://example.com/location_15,This is a sample popup description for Location 15
+16,Location_16,29.735415,62.559766,Lahore,Hospital,Under Construction,https://example.com/location_16,This is a sample popup description for Location 16
+17,Location_17,24.65185,68.847663,Karachi,Office,Inactive,https://example.com/location_17,This is a sample popup description for Location 17
+18,Location_18,33.384689,70.809895,Lahore,Market,Under Construction,https://example.com/location_18,This is a sample popup description for Location 18
+19,Location_19,29.461435,69.607857,Islamabad,Hospital,Under Construction,https://example.com/location_19,This is a sample popup description for Location 19
+20,Location_20,28.126445,69.636182,Islamabad,School,Active,https://example.com/location_20,This is a sample popup description for Location 20
+21,Location_21,29.698181,66.006971,Multan,School,Active,https://example.com/location_21,This is a sample popup description for Location 21
+22,Location_22,26.69539,67.525669,Karachi,School,Active,https://example.com/location_22,This is a sample popup description for Location 22
+23,Location_23,34.895961,69.27855,Karachi,Market,Active,https://example.com/location_23,This is a sample popup description for Location 23
+24,Location_24,26.23743,67.972959,Multan,Market,Inactive,https://example.com/location_24,This is a sample popup description for Location 24
+25,Location_25,36.477529,71.705318,Multan,Research Site,Under Construction,https://example.com/location_25,This is a sample popup description for Location 25
+26,Location_26,26.495974,68.130483,Multan,Research Site,Inactive,https://example.com/location_26,This is a sample popup description for Location 26
+27,Location_27,36.719426,70.50394,Quetta,Hospital,Under Construction,https://example.com/location_27,This is a sample popup description for Location 27
+28,Location_28,36.98149,70.860824,Lahore,Hospital,Active,https://example.com/location_28,This is a sample popup description for Location 28
+29,Location_29,33.300881,71.103642,Peshawar,Market,Under Construction,https://example.com/location_29,This is a sample popup description for Location 29
+30,Location_30,29.665285,75.054964,Islamabad,Office,Under Construction,https://example.com/location_30,This is a sample popup description for Location 30
+31,Location_31,36.470902,63.371399,Karachi,Research Site,Under Construction,https://example.com/location_31,This is a sample popup description for Location 31
+32,Location_32,34.449261,74.5552,Karachi,Research Site,Inactive,https://example.com/location_32,This is a sample popup description for Location 32
+33,Location_33,35.0352,72.509848,Hyderabad,Hospital,Under Construction,https://example.com/location_33,This is a sample popup description for Location 33
+34,Location_34,33.1793,70.612074,Karachi,Hospital,Under Construction,https://example.com/location_34,This is a sample popup description for Location 34
+35,Location_35,28.246088,63.497255,Karachi,Hospital,Active,https://example.com/location_35,This is a sample popup description for Location 35
+36,Location_36,33.278039,63.927618,Islamabad,Office,Inactive,https://example.com/location_36,This is a sample popup description for Location 36
+37,Location_37,36.075268,75.326551,Islamabad,School,Under Construction,https://example.com/location_37,This is a sample popup description for Location 37
+38,Location_38,27.64657,65.447925,Quetta,Hospital,Active,https://example.com/location_38,This is a sample popup description for Location 38
+39,Location_39,27.481307,69.63603,Hyderabad,Research Site,Active,https://example.com/location_39,This is a sample popup description for Location 39
+40,Location_40,27.219371,65.742429,Peshawar,School,Active,https://example.com/location_40,This is a sample popup description for Location 40
+41,Location_41,34.214183,68.089983,Islamabad,Market,Active,https://example.com/location_41,This is a sample popup description for Location 41
+42,Location_42,31.130142,72.916815,Islamabad,Office,Under Construction,https://example.com/location_42,This is a sample popup description for Location 42
+43,Location_43,27.932839,62.155249,Islamabad,Hospital,Inactive,https://example.com/location_43,This is a sample popup description for Location 43
+44,Location_44,27.681191,66.963651,Lahore,Market,Active,https://example.com/location_44,This is a sample popup description for Location 44
+45,Location_45,31.820858,74.463927,Multan,Market,Under Construction,https://example.com/location_45,This is a sample popup description for Location 45
+46,Location_46,27.924956,62.47756,Peshawar,Office,Under Construction,https://example.com/location_46,This is a sample popup description for Location 46
+47,Location_47,27.555023,75.075255,Quetta,Hospital,Under Construction,https://example.com/location_47,This is a sample popup description for Location 47
+48,Location_48,32.38077,75.407144,Hyderabad,Hospital,Active,https://example.com/location_48,This is a sample popup description for Location 48
+49,Location_49,28.188457,67.33942,Hyderabad,Market,Under Construction,https://example.com/location_49,This is a sample popup description for Location 49
+50,Location_50,33.464193,66.399329,Hyderabad,School,Inactive,https://example.com/location_50,This is a sample popup description for Location 50
+51,Location_51,35.697578,74.622928,Lahore,Market,Inactive,https://example.com/location_51,This is a sample popup description for Location 51
+52,Location_52,29.251997,73.83165,Islamabad,Research Site,Under Construction,https://example.com/location_52,This is a sample popup description for Location 52
+53,Location_53,36.100267,65.323882,Karachi,Hospital,Under Construction,https://example.com/location_53,This is a sample popup description for Location 53
+54,Location_54,26.832446,61.331183,Hyderabad,Market,Under Construction,https://example.com/location_54,This is a sample popup description for Location 54
+55,Location_55,29.869488,63.640789,Peshawar,Market,Active,https://example.com/location_55,This is a sample popup description for Location 55
+56,Location_56,36.911833,66.335926,Karachi,Research Site,Active,https://example.com/location_56,This is a sample popup description for Location 56
+57,Location_57,28.455199,68.066683,Lahore,Hospital,Under Construction,https://example.com/location_57,This is a sample popup description for Location 57
+58,Location_58,36.536554,66.905572,Islamabad,Research Site,Under Construction,https://example.com/location_58,This is a sample popup description for Location 58
+59,Location_59,30.419247,62.055099,Peshawar,Market,Under Construction,https://example.com/location_59,This is a sample popup description for Location 59
+60,Location_60,33.954341,65.890697,Hyderabad,Office,Active,https://example.com/location_60,This is a sample popup description for Location 60
+61,Location_61,30.621731,64.365922,Quetta,Hospital,Under Construction,https://example.com/location_61,This is a sample popup description for Location 61
+62,Location_62,27.693959,65.111283,Lahore,School,Inactive,https://example.com/location_62,This is a sample popup description for Location 62
+63,Location_63,32.620342,71.605602,Hyderabad,Market,Inactive,https://example.com/location_63,This is a sample popup description for Location 63
+64,Location_64,26.101525,61.306791,Multan,Research Site,Active,https://example.com/location_64,This is a sample popup description for Location 64
+65,Location_65,29.283872,72.602559,Peshawar,Research Site,Active,https://example.com/location_65,This is a sample popup description for Location 65
+66,Location_66,27.503618,65.959879,Peshawar,Research Site,Inactive,https://example.com/location_66,This is a sample popup description for Location 66
+67,Location_67,29.987343,68.281213,Multan,School,Inactive,https://example.com/location_67,This is a sample popup description for Location 67
+68,Location_68,35.018342,65.462264,Karachi,Market,Active,https://example.com/location_68,This is a sample popup description for Location 68
+69,Location_69,28.595348,61.129877,Islamabad,Research Site,Active,https://example.com/location_69,This is a sample popup description for Location 69
+70,Location_70,35.019181,68.541424,Multan,Research Site,Inactive,https://example.com/location_70,This is a sample popup description for Location 70
+71,Location_71,33.840263,70.664824,Hyderabad,Hospital,Inactive,https://example.com/location_71,This is a sample popup description for Location 71
+72,Location_72,34.607246,75.270442,Quetta,Market,Active,https://example.com/location_72,This is a sample popup description for Location 72
+73,Location_73,28.444364,64.098591,Karachi,Office,Active,https://example.com/location_73,This is a sample popup description for Location 73
+74,Location_74,34.676013,70.111597,Karachi,Market,Active,https://example.com/location_74,This is a sample popup description for Location 74
+75,Location_75,34.077429,67.341004,Islamabad,School,Under Construction,https://example.com/location_75,This is a sample popup description for Location 75
+76,Location_76,32.82343,73.707047,Peshawar,Office,Under Construction,https://example.com/location_76,This is a sample popup description for Location 76
+77,Location_77,28.834961,61.113717,Peshawar,Market,Active,https://example.com/location_77,This is a sample popup description for Location 77
+78,Location_78,30.626075,61.653776,Peshawar,Office,Active,https://example.com/location_78,This is a sample popup description for Location 78
+79,Location_79,28.816073,72.397433,Peshawar,School,Active,https://example.com/location_79,This is a sample popup description for Location 79
+80,Location_80,25.455823,74.61055,Karachi,School,Active,https://example.com/location_80,This is a sample popup description for Location 80
+81,Location_81,36.655637,66.192973,Hyderabad,Research Site,Active,https://example.com/location_81,This is a sample popup description for Location 81
+82,Location_82,26.587117,73.793659,Quetta,School,Inactive,https://example.com/location_82,This is a sample popup description for Location 82
+83,Location_83,24.914434,70.023515,Lahore,Research Site,Inactive,https://example.com/location_83,This is a sample popup description for Location 83
+84,Location_84,33.952492,72.844443,Hyderabad,School,Under Construction,https://example.com/location_84,This is a sample popup description for Location 84
+85,Location_85,35.919514,63.905721,Islamabad,Market,Inactive,https://example.com/location_85,This is a sample popup description for Location 85
+86,Location_86,27.137396,64.359983,Lahore,School,Under Construction,https://example.com/location_86,This is a sample popup description for Location 86
+87,Location_87,25.017471,73.712654,Multan,Hospital,Active,https://example.com/location_87,This is a sample popup description for Location 87
+88,Location_88,36.143792,67.713179,Quetta,School,Active,https://example.com/location_88,This is a sample popup description for Location 88
+89,Location_89,29.10004,69.54629,Hyderabad,Research Site,Under Construction,https://example.com/location_89,This is a sample popup description for Location 89
+90,Location_90,25.782596,66.655574,Hyderabad,School,Under Construction,https://example.com/location_90,This is a sample popup description for Location 90
+91,Location_91,26.683307,69.338001,Islamabad,Office,Inactive,https://example.com/location_91,This is a sample popup description for Location 91
+92,Location_92,26.271735,64.511841,Lahore,Market,Inactive,https://example.com/location_92,This is a sample popup description for Location 92
+93,Location_93,29.058683,69.428806,Karachi,Office,Active,https://example.com/location_93,This is a sample popup description for Location 93
+94,Location_94,30.527819,68.058748,Hyderabad,Research Site,Inactive,https://example.com/location_94,This is a sample popup description for Location 94
+95,Location_95,26.121253,73.720113,Multan,Hospital,Under Construction,https://example.com/location_95,This is a sample popup description for Location 95
+96,Location_96,24.656722,69.60824,Lahore,Market,Under Construction,https://example.com/location_96,This is a sample popup description for Location 96
+97,Location_97,25.328474,66.570633,Islamabad,Market,Under Construction,https://example.com/location_97,This is a sample popup description for Location 97
+98,Location_98,28.753406,67.571246,Hyderabad,Office,Active,https://example.com/location_98,This is a sample popup description for Location 98
+99,Location_99,33.066635,63.081011,Lahore,School,Under Construction,https://example.com/location_99,This is a sample popup description for Location 99
+100,Location_100,26.337835,72.518529,Karachi,Research Site,Inactive,https://example.com/location_100,This is a sample popup description for Location 100
